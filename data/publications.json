@@ -9,7 +9,8 @@
       "Ellen H. Fukuda"
     ],
     "arxiv": "2507.21495",
-    "doi": "10.48550/arXiv.2507.21495",
+    "doi": "10.1007/s10957-026-03169-x",
+    "arxiv_doi": "10.48550/arXiv.2507.21495",
     "abstract": "Second-order approximate KKT conditions and a complementary variant for nonlinear semidefinite optimization, their relation to weak second-order necessary conditions under stated regularity assumptions, and a penalty-based algorithm.",
     "preprint_year": 2025,
     "status": "accepted",
@@ -31,7 +32,7 @@
     "volume": "21",
     "issue": "4",
     "pages": "745–760",
-    "doi": "",
+    "doi": "10.61208/pjo-2025-035",
     "arxiv": "2503.01430",
     "publisher": "http://yokohamapublishers.jp/online2/oppjo/vol21/p745.html",
     "source": "https://www-optima.amp.i.kyoto-u.ac.jp/eng/pub_others.html",

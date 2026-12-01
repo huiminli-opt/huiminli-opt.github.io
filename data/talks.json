@@ -1,5 +1,6 @@
 [
   {
+    "id": "imi-kyushu-2026-nsdp-kkt2",
     "date": "2026-09-26",
     "date_label": "26 Sep 2026",
     "date_ja": "2026年9月26日",
@@ -16,6 +17,7 @@
     "scope": "domestic"
   },
   {
+    "id": "orsj-fall-2026-neco-reformulation",
     "date": "2026-09-11",
     "date_label": "11 Sep 2026",
     "date_ja": "2026年9月11日",
@@ -34,6 +36,7 @@
     "award_id": "orsj2026fall"
   },
   {
+    "id": "sscoke-2026-neco-slack",
     "date": "2026-09-01",
     "date_label": "1 Sep 2026",
     "date_ja": "2026年9月1日",
@@ -43,14 +46,15 @@
     ],
     "event": "Summer School on Continuous Optimization and Related Fields 2026",
     "event_ja": "連続最適化および関連分野に関する夏季学校2026",
-    "location": "Tokyo",
-    "location_ja": "東京",
+    "location": "The Institute of Statistical Mathematics, Tokyo",
+    "location_ja": "統計数理研究所",
     "format": "poster",
     "invited": false,
-    "source": "https://www-optima.amp.i.kyoto-u.ac.jp/eng/presentations.html",
+    "source": "https://www.ism.ac.jp/~mirai/sscoke/2026/",
     "scope": "domestic"
   },
   {
+    "id": "siam-op26-nsdp-kkt2",
     "date": "2026-06-05",
     "date_label": "5 Jun 2026",
     "date_ja": "2026年6月5日",
@@ -69,6 +73,7 @@
     "scope": "international"
   },
   {
+    "id": "orsj-spring-2025-nlp-kkt2",
     "date": "2025-03-06",
     "date_label": "6 Mar 2025",
     "date_ja": "2025年3月6日",
@@ -88,6 +93,7 @@
     "scope": "domestic"
   },
   {
+    "id": "orsj-fall-2024-nsdp-sequential",
     "date": "2024-09-10",
     "date_label": "10 Sep 2024",
     "date_ja": "2024年9月10日",
@@ -106,6 +112,7 @@
     "scope": "domestic"
   },
   {
+    "id": "rims-2024-nlp-sequential",
     "date": "2024-08-27",
     "date_label": "27 Aug 2024",
     "date_ja": "2024年8月27日",
@@ -114,7 +121,7 @@
       "Yuya Yamakawa",
       "Ellen H. Fukuda"
     ],
-    "event": "RIMS Symposium: Advances in Mathematical Optimization and Related Fields",
+    "event": "Advances in mathematical optimization and related topics",
     "event_ja": "RIMS共同研究（公開型）：数理最適化の進展とその周辺",
     "location": "Kyoto",
     "location_ja": "京都",
@@ -124,6 +131,7 @@
     "scope": "domestic"
   },
   {
+    "id": "easiam-2024-nsdp-second-order",
     "date": "2024-06-30",
     "date_label": "30 Jun 2024",
     "date_ja": "2024年6月30日",
@@ -142,6 +150,7 @@
     "scope": "international"
   },
   {
+    "id": "orsj-spring-2024-nsdp-second-order",
     "date": "2024-03-07",
     "date_label": "7 Mar 2024",
     "date_ja": "2024年3月7日",

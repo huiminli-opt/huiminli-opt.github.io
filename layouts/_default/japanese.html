@@ -3,7 +3,13 @@
   <header class="page-heading">
     <h1>{{ hugo.Data.profile.name_ja }} <span class="name-roman" lang="en">{{ hugo.Data.profile.name }}</span></h1>
     {{ .Content }}
-    <p><a href="mailto:{{ hugo.Data.profile.email }}">{{ hugo.Data.profile.email }}</a></p>
+    <p>
+      <a href="mailto:{{ hugo.Data.profile.email }}">{{ hugo.Data.profile.email }}</a>
+      {{ with hugo.Data.profile.orcid }}
+      <span aria-hidden="true">·</span>
+      <a href="{{ . }}" rel="me">ORCID</a>
+      {{ end }}
+    </p>
   </header>
 
   <section id="publications-ja" aria-labelledby="papers-heading-ja">

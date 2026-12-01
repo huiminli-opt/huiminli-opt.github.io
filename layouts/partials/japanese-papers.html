@@ -13,7 +13,9 @@
         {{- else }} {{ .volume }}({{ .issue }}){{ with .pages }}, {{ . }}{{ end }} ({{ .year }}).
         {{- end }}
       {{ else }}arXiv:{{ .arxiv }} ({{ .year }}).{{ end }}
-      <a href="https://arxiv.org/pdf/{{ .arxiv }}">[PDF]</a>{{ with .doi }} <a href="https://doi.org/{{ . }}">{{ if strings.HasPrefix . "10.48550/" }}[arXiv DOI]{{ else }}[DOI]{{ end }}</a>{{ end }}
+      {{ if eq .category "journal" }}<a href="https://arxiv.org/abs/{{ .arxiv }}">[arXiv]</a>{{ end }}
+      <a href="https://arxiv.org/pdf/{{ .arxiv }}">[PDF]</a>
+      {{ partial "publication-dois.html" (dict "paper" . "ja" true) }}
     </li>
     {{ end }}
   </ol>

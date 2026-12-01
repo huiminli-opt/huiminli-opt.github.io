@@ -8,7 +8,11 @@
     {{ end }}
     <h1 class="profile__name" id="profile-name">Huimin Li</h1>
     <p class="profile__title">Ph.D. Candidate</p>
-    <p class="profile__institution">Graduate School of Informatics<br>Kyoto University</p>
+    <p class="profile__institution">
+      <a href="https://www.amp.i.kyoto-u.ac.jp/">Department of Applied Mathematics and Physics</a><br>
+      <a href="https://www.i.kyoto-u.ac.jp/en/">Graduate School of Informatics</a><br>
+      Kyoto University
+    </p>
     <div class="profile__bio">{{ .Content }}</div>
     <div class="profile-links">
       <a href="mailto:{{ hugo.Data.profile.email }}">{{ hugo.Data.profile.email }}</a>

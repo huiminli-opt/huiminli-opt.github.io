@@ -1,0 +1,17 @@
+{{- $arxivDOI := .paper.arxiv_doi -}}
+{{- with .paper.doi }}
+  {{- if strings.HasPrefix . "10.48550/" }}
+    {{- $arxivDOI = . -}}
+  {{- else if eq $.paper.status "accepted" }}
+    {{- if $.ja }}
+      <span lang="ja">掲載誌 DOI {{ . }}（公開待ち）</span>
+    {{- else }}
+      <span>Journal DOI {{ . }} (link pending)</span>
+    {{- end }}
+  {{- else }}
+    <a href="https://doi.org/{{ . }}"{{ if $.ja }} lang="ja"{{ end }}>{{ if $.ja }}[掲載誌 DOI]{{ else }}Journal DOI{{ end }}</a>
+  {{- end }}
+{{- end }}
+{{- with $arxivDOI }}
+  <a href="https://doi.org/{{ . }}">{{ if $.ja }}[arXiv DOI]{{ else }}arXiv DOI{{ end }}</a>
+{{- end }}

@@ -18,6 +18,10 @@
       {{ else }}
       <span class="pending-profile">LinkedIn</span>
       {{ end }}
+      {{ with hugo.Data.profile.orcid }}
+      <span aria-hidden="true">·</span>
+      <a href="{{ . }}" rel="me">ORCID</a>
+      {{ end }}
     </div>
   </section>
 
